@@ -1,0 +1,22 @@
+PROPERTY SCREEN — RESPONSIVE CUSTOMER PORTAL PAGE
+
+Replace the existing customer-services.html file with the supplied responsive version.
+
+GITHUB STEPS
+1. Open the PROPERTY SCREEN GitHub repository.
+2. Open the public-site folder (the same folder that contains index.html).
+3. Open customer-services.html.
+4. Choose Edit (pencil) or upload the replacement file and confirm that it overwrites customer-services.html.
+5. Commit the change to the main branch.
+6. After GitHub Pages publishes it, test:
+   https://propertyscreening.github.io/property-screen/customer-services.html
+
+MOBILE BEHAVIOUR
+- The four customer service cards show in two columns on wide screens.
+- The cards stack into one column on phone-sized screens.
+- Action buttons expand to the available width on smaller screens.
+- The page includes a mobile viewport setting and small-screen layout rules.
+
+IMPORTANT
+Keep customer-services.html in the same public-site folder as index.html.
+Do not change any Apps Script Code.gs files for this website display update.
