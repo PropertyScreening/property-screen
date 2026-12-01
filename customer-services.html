@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123C35">
+  <meta name="description" content="Access PROPERTY SCREEN customer services: request a visit, sign in to your dashboard, track a booking or complete a requested payment.">
+  <title>Customer Services | PROPERTY SCREEN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#123C35;--charcoal:#18201E;--ivory:#F5F2EA;--white:#fff;--lime:#C7F36B;--sage:#A8B9AE;--muted:#64736b;--line:#e2e8e1;--shadow:0 22px 60px rgba(18,60,53,.10}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--ivory);color:var(--charcoal);font-family:'DM Sans',Arial,sans-serif;line-height:1.55}
+    a{color:inherit}
+    .topbar{background:var(--green);color:var(--white);border-bottom:1px solid rgba(255,255,255,.14)}
+    .topbar-inner{max-width:1120px;margin:auto;padding:19px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font:800 17px/1 'Manrope',sans-serif;letter-spacing:.13em}
+    .tagline{font-size:11px;color:#d7e2db;margin-top:7px}
+    .home-link{color:var(--lime);font-size:13px;font-weight:700;text-decoration:none}
+    .wrap{max-width:1040px;margin:0 auto;padding:70px 24px 56px}
+    .eyebrow{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#698148}
+    h1{font:800 clamp(34px,5vw,54px)/1.08 'Manrope',sans-serif;color:var(--green);letter-spacing:-.04em;margin:13px 0 15px}
+    .intro{max-width:660px;color:var(--muted);font-size:16px;margin:0 0 34px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px;min-height:218px;display:flex;flex-direction:column;box-shadow:0 8px 26px rgba(18,60,53,.045);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+    .card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cbd9ca}
+    .number{font:800 11px 'Manrope',sans-serif;color:#7b925e;letter-spacing:.15em}
+    h2{font:800 22px/1.2 'Manrope',sans-serif;color:var(--green);margin:15px 0 9px}
+    .card p{color:var(--muted);font-size:14px;margin:0 0 22px;max-width:420px}
+    .action{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;text-decoration:none;background:var(--green);color:var(--white);padding:12px 17px;border-radius:9px;font-weight:800;font-size:13px;min-height:44px}
+    .action:hover{background:#1b5147}
+    .card.payment{background:#fafff0;border-color:#dce9c6}
+    .card.payment .action{background:#263e24;color:var(--lime)}
+    .notice{margin-top:24px;background:#eaf0e9;border-left:4px solid var(--lime);padding:17px 19px;border-radius:10px;color:#405149;font-size:13px}
+    .notice strong{color:var(--green)}
+    footer{border-top:1px solid #dfe5dc;padding:22px 24px;color:#718077;text-align:center;font-size:11px}
+    @media(max-width:650px){.topbar-inner{align-items:flex-start}.wrap{padding-top:48px}.grid{grid-template-columns:1fr}.card{min-height:190px}.home-link{font-size:12px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <div class="brand">PROPERTY SCREEN</div>
+        <div class="tagline">Your Property Is Never Out of Sight.</div>
+      </div>
+      <a class="home-link" href="./index.html">← Back to website</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="eyebrow">Customer access centre</div>
+    <h1>How can we help you?</h1>
+    <p class="intro">All PROPERTY SCREEN customer services are collected here. Choose the action you need below. Use the same email address that you registered with your booking.</p>
+
+    <section class="grid" aria-label="Customer services">
+      <article class="card">
+        <div class="number">01 / ACCOUNT</div>
+        <h2>Customer Login</h2>
+        <p>Sign in to your customer dashboard using a six-digit one-time password sent to your registered email. View your properties, bookings and subscription details.</p>
+        <a class="action" href="https://script.google.com/macros/s/AKfycbzclAbLJHVOsoNcrk_3GCtOUDc7zAbM-RUXe722GFlQZlLB5tgGy3I8S25bEUNXOkfX/exec?view=dashboard" target="_blank" rel="noopener">Open Customer Login&nbsp; ↗</a>
+      </article>
+
+      <article class="card">
+        <div class="number">02 / NEW REQUEST</div>
+        <h2>Request a Visit</h2>
+        <p>Submit your property details, choose the service and plan, and share your preferred visit date and time. Our team will review your request and contact you.</p>
+        <a class="action" href="https://script.google.com/macros/s/AKfycbzclAbLJHVOsoNcrk_3GCtOUDc7zAbM-RUXe722GFlQZlLB5tgGy3I8S25bEUNXOkfX/exec" target="_blank" rel="noopener">Request a Visit&nbsp; ↗</a>
+      </article>
+
+      <article class="card">
+        <div class="number">03 / BOOKING STATUS</div>
+        <h2>Track Your Booking</h2>
+        <p>Check the progress of an existing request using the Booking ID and the exact email address registered with that booking.</p>
+        <a class="action" href="https://script.google.com/macros/s/AKfycbzclAbLJHVOsoNcrk_3GCtOUDc7zAbM-RUXe722GFlQZlLB5tgGy3I8S25bEUNXOkfX/exec?view=track" target="_blank" rel="noopener">Track Booking&nbsp; ↗</a>
+      </article>
+
+      <article class="card payment">
+        <div class="number">04 / SUBSCRIPTION PAYMENT</div>
+        <h2>Make a Payment</h2>
+        <p>Open the secure payment page with your Booking ID and registered email after PROPERTY SCREEN has reviewed your request and sent you a payment request.</p>
+        <a class="action" href="https://script.google.com/macros/s/AKfycbzclAbLJHVOsoNcrk_3GCtOUDc7zAbM-RUXe722GFlQZlLB5tgGy3I8S25bEUNXOkfX/exec?view=payment" target="_blank" rel="noopener">Open Payment Page&nbsp; ↗</a>
+      </article>
+    </section>
+
+    <div class="notice"><strong>Important:</strong> Submitting a visit request does not confirm a visit or activate a subscription. Make a payment only after receiving an official payment request from PROPERTY SCREEN and reviewing the displayed amount and terms. A booking is confirmed separately after the team verifies payment, service coverage, access, schedule and agent availability.</div>
+  </main>
+
+  <footer>PROPERTY SCREEN · Your Property Is Never Out of Sight.</footer>
+</body>
+</html>
