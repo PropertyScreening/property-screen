@@ -479,3 +479,44 @@
 @media(max-width:800px){.screening-wizard{padding:21px}.wizard-actions{align-items:stretch}.wizard-actions .button{flex:1;justify-content:center}.wizard-step-dot{grid-template-columns:28px auto;gap:5px}.wizard-step-dot b{width:28px;height:28px}.wizard-step-dot small{font-size:7px}}
 @media(max-width:520px){.screening-wizard{padding:17px}.wizard-topline{font-size:8px}.wizard-steps{gap:6px}.wizard-step-dot{grid-template-columns:25px auto;gap:4px}.wizard-step-dot b{width:25px;height:25px;font-size:8px}.wizard-step-dot small{font-size:6px;letter-spacing:.08em}.wizard-actions{gap:8px}.wizard-actions .button{padding:11px 12px;font-size:9px}.form-panel-heading h3{font-size:21px}}
 @media(prefers-reduced-motion:reduce){.form-panel{animation:none}.wizard-progress span,.wizard-step-dot b{transition:none}}
+/* PROPERTY SCREEN – Mobile Service Area Marquee Fix */
+
+@media (max-width: 700px) {
+
+  .locations-section .location-marquee {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+  }
+
+  .locations-section .location-marquee-track {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    width: max-content !important;
+    max-width: none !important;
+    gap: 0 !important;
+
+    animation: psMobileAreaTicker 28s linear infinite !important;
+    animation-play-state: running !important;
+
+    will-change: transform;
+  }
+
+  .locations-section .location-marquee-track > span {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    margin-right: 28px !important;
+  }
+}
+
+@keyframes psMobileAreaTicker {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
